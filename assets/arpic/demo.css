@@ -1,0 +1,104 @@
+#ar-inter {
+    margin: 30px 0;
+}
+
+#ar-inter .right {
+    padding: 20px;
+    border: 1px solid #935c24;
+}
+
+#ar-inter .ar-btn-title {
+    margin-bottom: 15px;
+}
+
+#ar-inter .ar-desc p {
+    margin: 0 0 10px;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+#ar-inter .ar-img {
+    background-image: url('../images/arpic/middle-earth.jpg');
+    background-size: 102%;
+}
+
+#ar-inter .ar-img .ar-btn1 {
+    left: 27%;
+    bottom: 70%;
+}
+
+#ar-inter .ar-img .ar-btn2 {
+    left: 81%;
+    bottom: 23%;
+}
+
+#ar-inter .ar-img .ar-btn3 {
+    left: 44%;
+    bottom: 27%;
+}
+
+#ar-inter .ar-img .ar-btn4 {
+    left: 52%;
+    bottom: 70%;
+}
+
+#ar-inter .ar-img .ar-btn5 {
+    left: 69%;
+    bottom: 79%;
+}
+
+#ar-inter .ar-img.ar-btn1 {
+    background-size: 460% !important;
+    background-position-x: 25% !important;
+    background-position-y: 20% !important;
+}
+
+#ar-inter .ar-img.ar-btn2 {
+    background-size: 335% !important;
+    background-position-x: 95% !important;
+    background-position-y: 78% !important;
+}
+
+#ar-inter .ar-img.ar-btn3 {
+    background-size: 430% !important;
+    background-position-x: 45% !important;
+    background-position-y: 71% !important;
+}
+
+#ar-inter .ar-img.ar-btn4 {
+    background-size: 550% !important;
+    background-position-x: 55% !important;
+    background-position-y: 20% !important;
+}
+
+#ar-inter .ar-img.ar-btn5 {
+    background-size: 530% !important;
+    background-position-x: 75% !important;
+    background-position-y: 11% !important;
+}
+
+#ar-inter .ar-img .ar-btn1::before {
+    content: 'Шир';
+}
+
+#ar-inter .ar-img .ar-btn2::before {
+    content: 'Мордор';
+    left: auto;
+    right: 23px;
+}
+
+#ar-inter .ar-img .ar-btn3::before {
+    content: 'Гондор';
+}
+
+#ar-inter .ar-img .ar-btn4::before {
+    content: 'Ривенделл';
+}
+
+#ar-inter .ar-img .ar-btn5::before {
+    content: 'Эребор';
+}
+
+#ar-inter.ar-active .ar-img span::before {
+    display: none;
+}
